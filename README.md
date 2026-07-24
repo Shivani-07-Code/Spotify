@@ -4,7 +4,7 @@ A simple and responsive **Spotify Clone Frontend** built using **HTML** and **CS
 
 ## 📸 Screenshot
 
-![Spotify Clone](screenshot.jpg)
+![Spotify Clone](screenshot.png)
 
 ## ✨ Features
 
